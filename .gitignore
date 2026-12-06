@@ -1,0 +1,33 @@
+# Environment & secrets (never commit API keys)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+ENV/
+conda-meta/
+
+# Local runtime database & trace logs
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+logs/
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
