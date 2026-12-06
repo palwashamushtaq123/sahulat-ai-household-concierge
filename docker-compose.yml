@@ -1,0 +1,12 @@
+services:
+  sahulat-concierge:
+    build: .
+    container_name: sahulat-ai-concierge
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./sahulat_concierge.db:/app/sahulat_concierge.db
+      - ./logs:/app/logs
+    restart: unless-stopped
