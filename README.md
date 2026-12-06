@@ -1,6 +1,6 @@
 # Sahulat AI — Multi-Agent Household Concierge
 
-An interactive multi-agent household concierge built for **FemHack 2026 (Option 4)** that handles Karachi home service bookings, health appointments, and grounded policy/support queries in **English and Roman Urdu**, backed by explicit user confirmation, a **PKR 25,000** per-session spend cap, SQLite persistence, PII-redacted tracing, and a 10-scenario evaluation suite.
+An interactive multi-agent household concierge built for **FemHack 2026** that handles Karachi home service bookings, health appointments, and grounded policy/support queries in **English and Roman Urdu**, backed by explicit user confirmation, a **PKR 25,000** per-session spend cap, SQLite persistence, PII-redacted tracing, and a 10-scenario evaluation suite.
 
 - **Author:** Palwasha Sheikh Mushtaq Ahmed (GR: `772040`)
 - **Live Demo:** [https://sahulat-ai-household-concierge-8m7tvo55l9uavcm5ewy7xx.streamlit.app/](https://sahulat-ai-household-concierge-8m7tvo55l9uavcm5ewy7xx.streamlit.app/)
